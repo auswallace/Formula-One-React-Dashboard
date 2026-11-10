@@ -34,7 +34,7 @@ A comprehensive Formula 1 dashboard built with React, featuring enhanced sector 
 
 1. **Navigate to the project directory:**
    ```bash
-   cd "/Users/austinwallace/Formula 1/f1_react"
+   cd Formula-One-React-Dashboard
    ```
 
 2. **Install dependencies:**
